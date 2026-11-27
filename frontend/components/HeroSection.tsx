@@ -26,7 +26,7 @@ export default function HeroSection() {
       </div>
       {/*image*/}
       <div className="z-20 right-0 pt-10 pb-10 absolute w-full h-11/12 p-2">
-        <Image
+        <img
           src="https://drive.google.com/file/d/1Y6C0m_2K2I0rWGlzFNdl_ixputQ_occh/view?usp=sharing"
           alt="BeeHive"
           width={800}
