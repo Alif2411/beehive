@@ -4,9 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --port 4000 --turbopack",
-    "build": "next build --turbopack --no-lint",
-    "start": "next start",
-    "lint": "eslint"
+    "build": "next build --turbopack",
+    "start": "next start"
   },
   "dependencies": {
     "aos": "^2.3.4",
