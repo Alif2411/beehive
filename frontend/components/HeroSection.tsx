@@ -29,8 +29,8 @@ export default function HeroSection() {
         <img
           src="https://drive.google.com/uc?export=view&id=1Y6C0m_2K2I0rWGlzFNdl_ixputQ_occh"
           alt="BeeHive"
-          width={800}
-          height={600}
+          width="800"
+          height="600"
           className="object-contain w-full h-full"
         />
       </div>
