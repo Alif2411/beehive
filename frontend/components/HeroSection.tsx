@@ -27,7 +27,7 @@ export default function HeroSection() {
       {/*image*/}
       <div className="z-20 right-0 pt-10 pb-10 absolute w-full h-11/12 p-2">
         <Image
-          src="/HeroHouse.png"
+          src="/House.png"
           alt="BeeHive"
           width={800}
           height={600}
